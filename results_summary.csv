@@ -1,0 +1,4 @@
+Scenario,Energy_Cost_CAD,Demand_Cost_CAD,Total_Bill_CAD,Annual_Savings_CAD,Annual_Peak_kW
+Baseline (No BESS),115585.65,30491.4,146077.05,0.0,237.1
+Rule-Based Dispatch,111374.88,32228.4,143603.28,2473.77,241.0
+SciPy LP Optimizer,112026.72,21376.59,133403.31,12673.74,168.0
